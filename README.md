@@ -9,6 +9,7 @@
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Oussama%20Kaddech-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/oussama-kaddech-672ba81ba/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-oussamakaddechportfolio.netlify.app-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://oussamakaddechportfolio.netlify.app/)
 [![Gmail](https://img.shields.io/badge/Gmail-oussama.kaddech11%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:oussama.kaddech11@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-oussamakaddech-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/oussamakaddech?tab=repositories)
 ![Profile views](https://komarev.com/ghpvc/?username=oussamakaddech&label=Profile%20Views&color=0ea5e9&style=for-the-badge)
@@ -20,6 +21,8 @@
 ## ⚡ About Me
 
 I'm **Oussama Kaddech**, a **Full-Stack Developer** and **AI Automation Engineer** turning complex ideas into fast, useful products where modern web engineering meets artificial intelligence.
+
+🎓 **Computer Engineering student at ESPRIT, Tunis** — specializing in Software Engineering & Full-Stack Development, **graduating in November 2026**.
 
 | 🤖 AI & LLM Engineering | 🎬 Video Automation | 🌐 Full-Stack Development |
 | :---: | :---: | :---: |
@@ -117,6 +120,7 @@ I'm always happy to exchange about **AI agents, video automation, open-source pr
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Oussama%20Kaddech-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/oussama-kaddech-672ba81ba/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-oussamakaddechportfolio.netlify.app-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://oussamakaddechportfolio.netlify.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-oussamakaddech-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/oussamakaddech)
 [![Gmail](https://img.shields.io/badge/Gmail-oussama.kaddech11%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:oussama.kaddech11@gmail.com)
 [![Outlook](https://img.shields.io/badge/Outlook-Oussama.KADDECH%40esprit.tn-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:Oussama.KADDECH@esprit.tn)
@@ -130,5 +134,5 @@ I'm always happy to exchange about **AI agents, video automation, open-source pr
 ---
 
 <div align="center">
-<sub><strong>Keywords:</strong> Oussama Kaddech · Full-Stack Developer · AI Engineer · Python Developer · React Developer · Angular · Node.js · Spring Boot · FastAPI · LLM Agents · OpenAI Agents SDK · Video Automation · FFmpeg · Whisper · OpenCV · Docker · GitHub Actions · Open Source</sub>
+<sub><strong>Keywords:</strong> Oussama Kaddech · Full-Stack Developer · AI Engineer · ESPRIT · Graduating November 2026 · Python Developer · React Developer · Angular · Node.js · Spring Boot · FastAPI · LLM Agents · OpenAI Agents SDK · Video Automation · FFmpeg · Whisper · OpenCV · Docker · GitHub Actions · Open Source</sub>
 </div>
