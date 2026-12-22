@@ -6,8 +6,8 @@
 
 **I build AI-powered web platforms, LLM agents, and automated video content pipelines — with Python, React, Node.js and Spring Boot.**
 
-[![GitHub followers](https://img.shields.io/github/followers/oussamakaddech?label=Followers&style=for-the-badge&logo=github&color=181717)](https://github.com/oussamakaddech?tab=followers)
-[![GitHub stars](https://img.shields.io/github/stars/oussamakaddech?label=Stars&style=for-the-badge&logo=github&color=181717)](https://github.com/oussamakaddech?tab=repositories)
+[![GitHub](https://img.shields.io/badge/GitHub-oussamakaddech-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/oussamakaddech?tab=repositories)
+[![Open Source](https://img.shields.io/badge/Open%20Source-Builder-2EA043?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](https://github.com/oussamakaddech?tab=repositories)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Oussama%20Kaddech-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/oussama-kaddech-672ba81ba/)
 [![Email](https://img.shields.io/badge/Email-oussama.kaddech11%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:oussama.kaddech11@gmail.com)
 
