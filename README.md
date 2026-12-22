@@ -24,6 +24,8 @@ I'm **Oussama Kaddech**, a **Full-Stack Developer** and **AI Automation Engineer
 
 🎓 **Computer Engineering student at ESPRIT, Tunis** — specializing in Software Engineering & Full-Stack Development, **graduating in November 2026**.
 
+💼 **PFE 2026** — built the [D2F teacher professional development platform](https://github.com/oussamakaddech/pfe-d2f-enseignants) with 7 Spring Boot microservices, a Python/FastAPI AI recommendation service and a React 19 frontend.
+
 | 🤖 AI & LLM Engineering | 🎬 Video Automation | 🌐 Full-Stack Development |
 | :---: | :---: | :---: |
 | AI agents with the **OpenAI Agents SDK**, provider-agnostic LLM integrations (**OpenAI, NVIDIA NIM, Ollama**) and deterministic validation pipelines. | End-to-end clipping with **Whisper**, **FFmpeg**, **OpenCV** and **Playwright**: vertical subtitled Shorts for TikTok, YouTube Shorts and Instagram Reels. | **React, Angular, Node.js** frontends, **Spring Boot, FastAPI, Python** backends, **MongoDB / MySQL** databases and **Docker / GitHub Actions** workflows. |
