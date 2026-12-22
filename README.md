@@ -1,109 +1,111 @@
 <div align="center">
+  <img src="./assets/hero.svg" width="100%" alt="Oussama Kaddech — Full-Stack Developer and AI Automation Engineer | Python, React, Node.js, Spring Boot, FastAPI, LLM Agents" />
+</div>
 
-# Oussama Kaddech
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=780&lines=Full-Stack+Developer+%C3%97+AI+Automation+Engineer;Building+LLM+agents+%26+video+clipping+tools;Python+%C2%B7+React+%C2%B7+Node.js+%C2%B7+Spring+Boot+%C2%B7+FastAPI;Open+to+collaborations+on+open-source+projects" alt="Full-Stack Developer, AI Automation Engineer, building LLM agents and video clipping tools" />
+</div>
 
-### Full-Stack Developer · AI & Automation Engineer
+<div align="center">
 
-**I build AI-powered web platforms, LLM agents, and automated video content pipelines — with Python, React, Node.js and Spring Boot.**
-
-[![GitHub](https://img.shields.io/badge/GitHub-oussamakaddech-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/oussamakaddech?tab=repositories)
-[![Open Source](https://img.shields.io/badge/Open%20Source-Builder-2EA043?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](https://github.com/oussamakaddech?tab=repositories)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Oussama%20Kaddech-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/oussama-kaddech-672ba81ba/)
-[![Email](https://img.shields.io/badge/Email-oussama.kaddech11%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:oussama.kaddech11@gmail.com)
-
-<img src="https://komarev.com/ghpvc/?username=oussamakaddech&label=Profile%20views&color=0e75b6&style=flat" alt="Oussama Kaddech GitHub profile views" />
+[![Gmail](https://img.shields.io/badge/Gmail-oussama.kaddech11%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:oussama.kaddech11@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-oussamakaddech-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/oussamakaddech?tab=repositories)
+![Profile views](https://komarev.com/ghpvc/?username=oussamakaddech&label=Profile%20Views&color=0ea5e9&style=for-the-badge)
 
 </div>
 
 ---
 
-## 👋 About Me
+## ⚡ About Me
 
-Hi, I'm **Oussama Kaddech**, a **Full-Stack Developer** and **AI Engineer** who enjoys turning complex ideas into fast, useful products.
+I'm **Oussama Kaddech**, a **Full-Stack Developer** and **AI Automation Engineer** turning complex ideas into fast, useful products where modern web engineering meets artificial intelligence.
 
-- 🤖 **AI & LLM engineering** — AI agents with the OpenAI Agents SDK, provider-agnostic LLM integrations (OpenAI, NVIDIA NIM, Ollama), content selection and refinement.
-- 🎬 **Video automation** — end-to-end clipping pipelines with Whisper transcription, FFmpeg rendering, computer vision and Playwright browser automation.
-- 🌐 **Full-stack development** — modern web and mobile interfaces with React, Angular and Node.js, robust backends with Spring Boot, FastAPI and Python.
-- ⚙️ **DevOps & tooling** — Docker, Git, GitHub Actions, CI/CD and reproducible engineering workflows.
-- 🔭 Currently building **[video-clip-agent](https://github.com/oussamakaddech/video-clip-agent)**, an open-source AI clipping agent that turns long VODs into vertical, subtitled Shorts for TikTok, YouTube Shorts and Instagram Reels.
-- 💬 Open to collaboration on **AI agents, developer tools, video automation and full-stack web applications**.
+| 🤖 AI & LLM Engineering | 🎬 Video Automation | 🌐 Full-Stack Development |
+| :---: | :---: | :---: |
+| AI agents with the **OpenAI Agents SDK**, provider-agnostic LLM integrations (**OpenAI, NVIDIA NIM, Ollama**) and deterministic validation pipelines. | End-to-end clipping with **Whisper**, **FFmpeg**, **OpenCV** and **Playwright**: vertical subtitled Shorts for TikTok, YouTube Shorts and Instagram Reels. | **React, Angular, Node.js** frontends, **Spring Boot, FastAPI, Python** backends, **MongoDB / MySQL** databases and **Docker / GitHub Actions** workflows. |
+
+> 🔭 **Currently building [video-clip-agent](https://github.com/oussamakaddech/video-clip-agent)** — an open-source AI clipping agent that analyzes long VODs in the browser, selects highlights with an LLM, refines hooks and moments, and renders 9:16 subtitled videos with facecam and dynamic editing.
+
+💬 Open to collaboration on **AI agents, developer tools, video automation and full-stack web applications**.
 
 ---
 
 ## 🚀 Featured Projects
 
-| Project | Stack | What it does |
-|---|---|---|
-| **[video-clip-agent](https://github.com/oussamakaddech/video-clip-agent)** | Python · FastAPI · OpenAI Agents SDK · Whisper · FFmpeg · Playwright · OpenCV | AI video clipping agent: analyzes long VODs in the browser without downloading them, selects highlights with an LLM, refines hooks and moments, and renders 9:16 subtitled videos with facecam, dynamic editing and a web UI. |
-| **[VitaRenta](https://github.com/oussamakaddech/VitaRenta)** | Python · AI · Machine Learning | Smart and sustainable car rental platform: personalized vehicle recommendations, fleet optimization, demand prediction (Prophet, ARIMA), eco-scoring and analytics dashboards. |
-| **[pfe-d2f-enseignants](https://github.com/oussamakaddech/pfe-d2f-enseignants)** | JavaScript · Web platform | Teacher professional development platform (D2F) with predictive analytics and data-driven insights for education. |
-| **[TaskManager](https://github.com/oussamakaddech/TaskManager)** | JavaScript · Web app | Task management application to organize projects and daily work. |
-| **[atelierdevops](https://github.com/oussamakaddech/atelierdevops)** | Java · DevOps | Hands-on DevOps workshop project. |
-| **[email_validator](https://github.com/oussamakaddech/email_validator)** | Python | Email validation utility built in Python. |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/oussamakaddech/video-clip-agent">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=oussamakaddech&repo=video-clip-agent&theme=tokyonight&hide_border=true&description_lines_count=3" width="100%" alt="video-clip-agent — AI video clipping agent in Python, FastAPI, OpenAI Agents SDK, Whisper, FFmpeg" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/oussamakaddech/VitaRenta">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=oussamakaddech&repo=VitaRenta&theme=tokyonight&hide_border=true&description_lines_count=3" width="100%" alt="VitaRenta — AI-powered car rental recommendation and fleet optimization system in Python" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/oussamakaddech/pfe-d2f-enseignants">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=oussamakaddech&repo=pfe-d2f-enseignants&theme=tokyonight&hide_border=true&description_lines_count=3" width="100%" alt="pfe-d2f-enseignants — teacher professional development platform with predictive analytics in JavaScript" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/oussamakaddech/atelierdevops">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=oussamakaddech&repo=atelierdevops&theme=tokyonight&hide_border=true&description_lines_count=3" width="100%" alt="atelierdevops — Java DevOps workshop project" />
+      </a>
+    </td>
+  </tr>
+</table>
 
-➡️ **[Explore all repositories →](https://github.com/oussamakaddech?tab=repositories)**
+<div align="center">
+
+➡️ **[Explore all repositories](https://github.com/oussamakaddech?tab=repositories)**
+
+</div>
 
 ---
 
 ## 🛠️ Tech Stack
 
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
-
-**Frontend**
-
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-**Backend & APIs**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20API-02569B?style=for-the-badge&logo=swagger&logoColor=white)
-
-**AI, Vision & Automation**
-
-![OpenAI](https://img.shields.io/badge/OpenAI%20Agents%20SDK-412991?style=for-the-badge&logo=openai&logoColor=white)
-![LLM](https://img.shields.io/badge/LLM%20Integration-10A37F?style=for-the-badge&logo=openai&logoColor=white)
-![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Whisper](https://img.shields.io/badge/Whisper%20Transcription-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
-
-**Databases, DevOps & Tools**
-
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
----
-
-## 📊 GitHub Stats
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=py,js,ts,java,cs,react,angular,nodejs,spring,fastapi,mongodb,mysql,docker,git,githubactions,linux,ffmpeg,opencv,playwright,openai&perline=10" alt="Oussama Kaddech tech stack: Python, JavaScript, TypeScript, Java, C#, React, Angular, Node.js, Spring Boot, FastAPI, MongoDB, MySQL, Docker, Git, GitHub Actions, Linux, FFmpeg, OpenCV, Playwright, OpenAI" />
+</div>
 
 <div align="center">
 
-<a href="https://github.com/oussamakaddech">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=oussamakaddech&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Oussama Kaddech GitHub statistics — full-stack and AI developer" />
-</a>
-<a href="https://github.com/oussamakaddech">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=oussamakaddech&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Oussama Kaddech most used languages — Python, JavaScript, Java" />
-</a>
+![OpenAI Agents SDK](https://img.shields.io/badge/OpenAI_Agents_SDK-412991?style=flat-square&logo=openai&logoColor=white)
+![LLM Integration](https://img.shields.io/badge/LLM_Integration-10A37F?style=flat-square&logo=openai&logoColor=white)
+![Whisper](https://img.shields.io/badge/Whisper_Transcription-412991?style=flat-square&logo=openai&logoColor=white)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-0EA5E9?style=flat-square&logo=openai&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-02569B?style=flat-square&logo=swagger&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-<br />
+</div>
 
-<img src="https://streak-stats.demolab.com?user=oussamakaddech&theme=tokyonight&hide_border=true" alt="Oussama Kaddech GitHub contribution streak" />
+---
 
+## 📊 GitHub Analytics
+
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=oussamakaddech&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&cache_seconds=1800" alt="Oussama Kaddech GitHub stats — commits, pull requests, issues and stars" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=oussamakaddech&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&cache_seconds=1800" alt="Oussama Kaddech most used languages — Python, JavaScript, Java" />
+  <br />
+  <img src="https://streak-stats.demolab.com?user=oussamakaddech&theme=tokyonight&hide_border=true" alt="Oussama Kaddech GitHub contribution streak" />
+</div>
+
+---
+
+## 🐍 Contribution Graph
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/oussamakaddech/oussamakaddech/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/oussamakaddech/oussamakaddech/output/github-contribution-grid-snake.svg" />
+    <img alt="Oussama Kaddech GitHub contribution graph — animated snake" src="https://raw.githubusercontent.com/oussamakaddech/oussamakaddech/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
 </div>
 
 ---
@@ -118,6 +120,10 @@ I'm always happy to exchange about **AI agents, video automation, open-source pr
 [![GitHub](https://img.shields.io/badge/GitHub-oussamakaddech-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/oussamakaddech)
 [![Gmail](https://img.shields.io/badge/Gmail-oussama.kaddech11%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:oussama.kaddech11@gmail.com)
 [![Outlook](https://img.shields.io/badge/Outlook-Oussama.KADDECH%40esprit.tn-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:Oussama.KADDECH@esprit.tn)
+
+<br />
+
+<img src="./assets/footer.svg" width="100%" alt="Let's build something great together — AI Agents, Video Automation, Full-Stack Engineering, Open Source" />
 
 </div>
 

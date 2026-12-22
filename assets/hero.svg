@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Oussama Kaddech — Full-Stack Developer and AI Automation Engineer</title>
+  <desc id="hero-desc">Animated dark banner with aurora glow, the name Oussama Kaddech, the roles Full-Stack Developer and AI Automation Engineer, and pills for Python, React, Node.js, Spring Boot, FastAPI and LLM Agents.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070B18"/>
+      <stop offset="0.5" stop-color="#0D1326"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="0.5" stop-color="#818CF8"/>
+      <stop offset="1" stop-color="#C084FC"/>
+    </linearGradient>
+    <linearGradient id="pill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.04"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#06B6D4" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7C3AED" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <filter id="nameGlow" x="-20%" y="-40%" width="140%" height="180%">
+      <feDropShadow dx="0" dy="0" stdDeviation="14" flood-color="#38BDF8" flood-opacity="0.35"/>
+    </filter>
+    <clipPath id="clip">
+      <rect width="1200" height="340" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .aurora-a { animation: drift-a 12s ease-in-out infinite alternate; }
+    .aurora-b { animation: drift-b 14s ease-in-out infinite alternate; }
+    .bar { animation: pulse 4.5s ease-in-out infinite; transform-origin: 600px 184px; }
+    .dot { animation: blink 2.2s ease-in-out infinite; }
+    @keyframes drift-a { from { transform: translate(0, 0); } to { transform: translate(-55px, 18px); } }
+    @keyframes drift-b { from { transform: translate(0, 0); } to { transform: translate(45px, -18px); } }
+    @keyframes pulse { 0%, 100% { opacity: 0.7; transform: scaleX(1); } 50% { opacity: 1; transform: scaleX(1.18); } }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+  </style>
+
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="340" fill="url(#bg)"/>
+    <rect width="1200" height="340" fill="url(#grid)"/>
+
+    <circle class="aurora-a" cx="1050" cy="70" r="290" fill="url(#glowViolet)"/>
+    <circle class="aurora-b" cx="130" cy="300" r="280" fill="url(#glowCyan)"/>
+    <circle class="aurora-a" cx="640" cy="360" r="200" fill="url(#glowViolet)" opacity="0.45"/>
+
+    <text x="86" y="128" font-family="'Cascadia Code','SFMono-Regular',Consolas,monospace" font-size="46" font-weight="700" fill="#22D3EE" opacity="0.16">&lt;/&gt;</text>
+    <text x="1052" y="128" font-family="'Cascadia Code','SFMono-Regular',Consolas,monospace" font-size="46" font-weight="700" fill="#C084FC" opacity="0.16">{ }</text>
+
+    <rect x="476" y="46" width="248" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <circle class="dot" cx="496" cy="62" r="4" fill="#34D399"/>
+    <text x="604" y="67" text-anchor="middle" font-family="'Segoe UI','Inter',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" letter-spacing="2.2" fill="#CBD5E1">OPEN TO COLLABORATIONS</text>
+
+    <text x="600" y="162" text-anchor="middle" font-family="'Segoe UI','Inter',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="66" font-weight="800" letter-spacing="-1.5" fill="#FFFFFF" filter="url(#nameGlow)">Oussama Kaddech</text>
+
+    <rect class="bar" x="516" y="182" width="168" height="4" rx="2" fill="url(#accent)"/>
+
+    <text x="600" y="224" text-anchor="middle" font-family="'Segoe UI','Inter',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="20" font-weight="600" letter-spacing="3.4" fill="#A5B4FC">FULL-STACK DEVELOPER  ·  AI &amp; AUTOMATION ENGINEER</text>
+
+    <g font-family="'Segoe UI','Inter',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#E2E8F0" text-anchor="middle">
+      <rect x="238" y="252" width="98" height="38" rx="19" fill="url(#pill)" stroke="#FFFFFF" stroke-opacity="0.12"/>
+      <text x="287" y="276">Python</text>
+      <rect x="348" y="252" width="92" height="38" rx="19" fill="url(#pill)" stroke="#FFFFFF" stroke-opacity="0.12"/>
+      <text x="394" y="276">React</text>
+      <rect x="452" y="252" width="108" height="38" rx="19" fill="url(#pill)" stroke="#FFFFFF" stroke-opacity="0.12"/>
+      <text x="506" y="276">Node.js</text>
+      <rect x="572" y="252" width="130" height="38" rx="19" fill="url(#pill)" stroke="#FFFFFF" stroke-opacity="0.12"/>
+      <text x="637" y="276">Spring Boot</text>
+      <rect x="714" y="252" width="106" height="38" rx="19" fill="url(#pill)" stroke="#FFFFFF" stroke-opacity="0.12"/>
+      <text x="767" y="276">FastAPI</text>
+      <rect x="832" y="252" width="130" height="38" rx="19" fill="url(#pill)" stroke="#FFFFFF" stroke-opacity="0.12"/>
+      <text x="897" y="276">LLM Agents</text>
+    </g>
+
+    <text x="600" y="324" text-anchor="middle" font-family="'Cascadia Code','SFMono-Regular',Consolas,monospace" font-size="12" letter-spacing="2" fill="#64748B">github.com/oussamakaddech</text>
+
+    <rect x="0.5" y="0.5" width="1199" height="339" rx="24" fill="none" stroke="#FFFFFF" stroke-opacity="0.09"/>
+  </g>
+</svg>
